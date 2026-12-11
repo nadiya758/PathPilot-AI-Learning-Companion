@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../style.css">
 
   <script type="module" src="../script.js"></script>
+  <script type="module" src="../chat.js"></script>
 </head>
 
 <body class="dashboard-page">
@@ -241,8 +242,89 @@
 
       </aside>
          <div id="roadmapOutput" class="roadmap-output">
+        
+          
         <div id="roadmapResult"></div>
       </div>
+      
+<!-- AI Learning Assistant Chatbot -->
+<section class="chatbot-section" id="learningAssistant">
+
+  <div class="chatbot-header">
+    <div>
+      <span class="chatbot-tag">YOUR AI LEARNING COMPANION</span>
+      <h2>PathPilot AI Assistant</h2>
+      <p>Ask questions about programming, AI, or your learning roadmap.</p>
+    </div>
+
+    <span class="chatbot-status">
+      <span class="status-dot"></span>
+      AI Assistant
+    </span>
+  </div>
+
+  <!-- Chat Messages -->
+  <div
+    class="chatbot-messages"
+    id="chatMessages"
+    role="log"
+    aria-live="polite"
+    aria-label="Chat messages"
+  >
+    <div class="chat-message assistant-message">
+      <div class="message-avatar">P</div>
+      <div class="message-content">
+        <strong>PathPilot Assistant</strong>
+        <p>Hello! I'm your AI learning assistant. Ask me anything about your learning journey.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Suggested Questions -->
+  <div class="chat-suggestions">
+    <button type="button" class="chat-suggestion">
+      Explain my roadmap
+    </button>
+
+    <button type="button" class="chat-suggestion">
+      How should I practice Python?
+    </button>
+
+    <button type="button" class="chat-suggestion">
+      What should I learn next?
+    </button>
+  </div>
+
+  <!-- Chat Input -->
+  <form id="chatForm" class="chat-input-form">
+
+    <textarea
+      id="chatInput"
+      rows="1"
+      maxlength="2000"
+      placeholder="Ask your learning question..."
+      aria-label="Your message"
+      required
+    ></textarea>
+
+    <button
+      type="submit"
+      id="chatSendButton"
+      class="chat-send-button"
+      aria-label="Send message"
+    >
+      Send →
+    </button>
+
+  </form>
+
+  <p class="chatbot-footer">
+    AI-generated responses may contain mistakes. Always verify important information.
+  </p>
+
+</section>
+<!-- End AI Learning Assistant -->
+
 
     </div>
 
